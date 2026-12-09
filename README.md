@@ -30,14 +30,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[regtesn.nexustool.fun](https://regtesn.nexustool.fun/)** |
-| **Full URL** | `https://regtesn.nexustool.fun/` |
+| **Direct link** | **[regtesn.moltora.com](https://regtesn.moltora.com/)** |
+| **Full URL** | `https://regtesn.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[regtesn.nexustool.fun](https://regtesn.nexustool.fun/)** in your browser
+1. Open **[regtesn.moltora.com](https://regtesn.moltora.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Launch from Start menu or tray icon
